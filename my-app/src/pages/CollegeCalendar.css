@@ -1,5 +1,5 @@
 .calendar-page {
-  background-image: url("C:\Users\Infinity1\Desktop\clg project\my-app\public\img\calender.jpg"); /* your image path */
+  background-image: url("clg project\my-app\public\img\calender.jpg"); /* your image path */
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
