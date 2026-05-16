@@ -1,0 +1,305 @@
+
+/* BookRequestsAdmin.css */
+/* 
+.admin-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb, #e1f5fe);
+  font-family: "Poppins", sans-serif;
+  padding: 50px 20px;
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.admin-container h2 {
+  font-size: 2.4rem;
+  color: #0d47a1;
+  font-weight: 700;
+  margin-bottom: 30px;
+  text-shadow: 1px 1px 2px rgba(13, 71, 161, 0.2);
+  position: relative;
+}
+
+.admin-container h2::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, #1976d2, #42a5f5);
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+
+.requests-table {
+  width: 85%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.requests-table thead {
+  background: linear-gradient(90deg, #1976d2, #2196f3);
+  color: white;
+}
+
+.requests-table th,
+.requests-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid #e3f2fd;
+  font-size: 1rem;
+}
+
+.requests-table th {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.requests-table tr:hover {
+  background: #f5f9ff;
+  transition: background 0.3s ease;
+}
+
+
+.status-tag {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+.status-tag.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-tag.approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-tag.rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.btn-approve,
+.btn-reject {
+  border: none;
+  padding: 8px 14px;
+  margin: 0 5px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-approve {
+  background: linear-gradient(90deg, #2e7d32, #43a047);
+}
+
+.btn-reject {
+  background: linear-gradient(90deg, #c62828, #e53935);
+}
+
+.btn-approve:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(46, 125, 50, 0.3);
+}
+
+.btn-reject:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(198, 40, 40, 0.3);
+}
+
+
+@media (max-width: 768px) {
+  .requests-table {
+    width: 95%;
+    font-size: 0.9rem;
+  }
+
+  .btn-approve,
+  .btn-reject {
+    padding: 6px 10px;
+    margin: 2px;
+  }
+
+  .admin-container h2 {
+    font-size: 1.8rem;
+  }
+} */
+
+
+
+
+
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.req-container {
+  padding: 30px 20px;
+  background: linear-gradient(145deg, #0f172a, #1e293b);
+  font-family: 'Segoe UI', sans-serif;
+  color: #e2e8f0;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.04);
+  transition: all 0.3s ease;
+
+}
+
+/* ---- Heading ---- */
+.req-container h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+}
+
+/* ---- Table ---- */
+.req-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.req-table thead {
+  background: #1e293b;
+  color: #38bdf8;
+  font-weight: bold;
+  border-bottom: 1px solid #334155;
+}
+
+.req-table th,
+.req-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #334155;
+}
+
+.req-table tbody tr {
+  background: #0f172a;
+  transition: 0.3s ease;
+}
+
+.req-table tbody tr:hover {
+  background: #1e293b;
+  transform: translateX(5px);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.15);
+}
+
+/* ---- Status Badges ---- */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status.pending {
+  background: rgba(250, 204, 21, 0.15);
+  color: #facc15;
+  text-shadow: 0 0 4px rgba(250, 204, 21, 0.3);
+}
+
+.status.approved {
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  text-shadow: 0 0 4px rgba(56, 189, 248, 0.35);
+}
+
+/* ---- Buttons ---- */
+.accept-btn,
+.delete-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 8px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Accept Button */
+.accept-btn {
+  background: linear-gradient(to right, #2563eb, #38bdf8);
+  color: white;
+  box-shadow: 0 0 6px rgba(56, 189, 248, 0.3);
+}
+
+.accept-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(to right, #1e40af, #0ea5e9);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+}
+
+.accept-btn:disabled {
+  background: #475569;
+  color: #cbd5e1;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: linear-gradient(to right, #dc2626, #ef4444);
+  color: white;
+  box-shadow: 0 0 6px rgba(255, 0, 0, 0.3);
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(to right, #b91c1c, #dc2626);
+  box-shadow: 0 0 12px rgba(255, 0, 0, 0.4);
+}
+
+/* ---- Empty Message ---- */
+.req-container p {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* ---- Mobile View ---- */
+@media (max-width: 700px) {
+  .req-table th,
+  .req-table td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .accept-btn,
+  .delete-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .req-container h2 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,88 @@
+/* BookCard.css */
+
+.book-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 260px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(13, 71, 161, 0.25);
+}
+
+/* Book image */
+.book-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-bottom: 4px solid #1976d2;
+  transition: all 0.3s ease;
+}
+
+.book-card:hover img {
+  filter: brightness(0.95);
+}
+
+/* Title and author */
+.book-card h3 {
+  font-size: 1.25rem;
+  color: #0d47a1;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.book-card p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+/* Button */
+.request-btn {
+  background: linear-gradient(90deg, #1976d2, #2196f3);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(25, 118, 210, 0.3);
+  margin-bottom: 15px;
+}
+
+.request-btn:hover {
+  background: linear-gradient(90deg, #0d47a1, #1565c0);
+  transform: scale(1.08);
+  box-shadow: 0 6px 14px rgba(21, 101, 192, 0.4);
+}
+
+.request-btn:active {
+  transform: scale(0.97);
+}
+
+/* Subtle floating effect */
+.book-card::after {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 100px;
+  height: 100px;
+  background: rgba(25, 118, 210, 0.1);
+  border-radius: 50%;
+  transition: 0.5s;
+}
+
+.book-card:hover::after {
+  top: -20px;
+  right: -20px;
+  background: rgba(25, 118, 210, 0.15);
+}
+

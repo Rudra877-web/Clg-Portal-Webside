@@ -1,0 +1,233 @@
+/* .faculty-container {
+  padding: 30px;
+  margin: auto;
+}
+
+.faculty-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.faculty-form input {
+  padding: 10px;
+  flex: 1 1 200px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.faculty-form button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.faculty-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.faculty-card {
+  width: 260px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.faculty-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 auto;
+  text-align: center;
+  width: fit-content;
+}
+
+.faculty-buttons {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.faculty-buttons button {
+  padding: 5px 10px;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.faculty-buttons button:first-child {
+  background-color: #ffa500; 
+}
+
+.faculty-buttons button:last-child {
+  background-color: #dc3545; 
+}
+.faculty-photo {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+} */
+
+
+
+
+/* Faculty.css – Modern & Admin Friendly */
+
+.faculty-container {
+  padding: 40px 20px;
+  
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  color: #e2e8f0;
+  font-family: 'Segoe UI', sans-serif;
+ 
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.1);
+
+}
+
+.faculty-container h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #60a5fa;
+  text-shadow: 0 0 6px rgba(96, 165, 250, 0.3);
+}
+
+/* 🔷 Form Section */
+.faculty-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  box-shadow: inset 0 0 5px rgba(255, 255, 255, 0.05);
+}
+
+.faculty-form input {
+  flex: 1 1 220px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f1f5f9;
+  font-size: 15px;
+}
+
+.faculty-form input:focus {
+  border-color: #38bdf8;
+  outline: none;
+  box-shadow: 0 0 5px rgba(56, 189, 248, 0.4);
+}
+
+.faculty-form button {
+  padding: 10px 18px;
+  background-color: #38bdf8;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.faculty-form button:hover {
+  background-color: #0ea5e9;
+}
+
+/* 🧑‍🏫 Faculty Cards */
+.faculty-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.faculty-card {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 14px;
+  width: 270px;
+  padding: 20px;
+  box-shadow: 0 0 12px rgba(148, 163, 184, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #e2e8f0;
+}
+
+.faculty-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 255, 255, 0.08);
+}
+
+.faculty-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #475569;
+}
+
+/* ✨ Action Buttons */
+.faculty-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.faculty-buttons button {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.faculty-buttons button:first-child {
+  background-color: #facc15;
+  color: #000;
+}
+
+.faculty-buttons button:first-child:hover {
+  background-color: #eab308;
+}
+
+.faculty-buttons button:last-child {
+  background-color: #ef4444;
+}
+
+.faculty-buttons button:last-child:hover {
+  background-color: #dc2626;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 768px) {
+  .faculty-form {
+    flex-direction: column;
+  }
+
+  .faculty-card {
+    width: 100%;
+  }
+
+  .faculty-buttons {
+    flex-direction: column;
+  }
+}

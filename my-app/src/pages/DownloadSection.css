@@ -1,0 +1,107 @@
+/* .download-container {
+
+  margin: 40px auto;
+  padding: 30px;
+  background: #fefefe;
+  border: 1px solid #ddd;
+ border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  
+}
+
+.download-container h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #2e3a59;
+  font-weight: bold; 
+ 
+}
+
+.download-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.download-container li {
+  margin: 15px 0;
+}
+
+.download-container a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #0056b3;
+  background-color: #e6f0ff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: inline-block;
+  transition: background 0.3s, transform 0.2s;
+  font-weight: 500;
+  width: 50%;
+}
+
+.download-container a:hover {
+  background-color: #d0e2ff;
+  transform: scale(1.03);
+  color: #003d80;
+}
+ */
+
+ /* DownloadSection.css – Modern Glassy UI */
+
+.download-container {
+  padding: 50px 30px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.download-container h2 {
+  font-size: 3rem;
+  margin-bottom: 40px;
+  color: #60a5fa;
+  text-shadow: 0 0 12px rgba(96, 165, 250, 0.3);
+}
+
+.download-container ul {
+  list-style: none;
+  /* max-width: 600px; */
+  /* margin: 0 auto; */
+  gap: 50px;
+  display: flex;
+  justify-content: space-between; /* left & right push karega */
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+
+.download-container li {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 16px 24px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 20px rgba(96, 165, 250, 0.1);
+}
+
+.download-container li:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 30px rgba(96, 165, 250, 0.4);
+}
+
+.download-container a {
+  color: #f1f5f9;
+  font-size: 1.1rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.download-container a:hover {
+  color: #93c5fd;
+}

@@ -1,0 +1,207 @@
+/*new css*/
+/* Dashboard.css */
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* ---------- Hero Section ---------- */
+.hero-swiper {
+  position: relative;
+  border-radius:25px;
+}
+
+.swiper-slide-image {
+  width: 100%;
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.swiper-overlay {
+  position: absolute;
+  bottom: 60px;
+  left: 60px;
+  color:#fff;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  max-width: 600px;
+  animation: slideIn 1.2s ease-out;
+}
+
+.swiper-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.swiper-overlay p {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Swiper navigation buttons */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #ffffff;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #ff5722;
+}
+
+/* Swiper pagination bullets */
+.swiper-pagination-bullet {
+  background: rgba(255,255,255,0.7);
+}
+
+.swiper-pagination-bullet-active {
+  background: #ff5722;
+}
+
+/* ---------- Highlights Section ---------- */
+.highlights-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: 60px auto;
+  gap: 25px;
+  border-radius:25px;
+}
+
+.highlight-card {
+  flex: 1 1 250px;
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.highlight-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.highlight-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.highlight-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #1e3a8a;
+}
+
+.highlight-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* ---------- About Section ---------- */
+.about-section {
+
+  margin: 80px auto;
+  padding: 50px;
+  background: linear-gradient(135deg, #ffffff 0%, #f0f3f6 100%);
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+  line-height: 1.8;
+}
+
+.about-section h2 {
+  font-size: 2.8rem;
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.about-section p {
+  font-size: 1.15rem;
+  color: #555;
+  margin-bottom: 25px;
+  text-align: justify;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Animations ---------- */
+@keyframes slideIn {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Responsive ---------- */
+@media screen and (max-width: 1024px) {
+  .swiper-overlay {
+    left: 40px;
+    bottom: 40px;
+  }
+
+  .swiper-overlay h1 {
+    font-size: 2.5rem;
+    color:white;
+  }
+
+  .swiper-overlay p {
+    font-size: 1.1rem;
+     color:white;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .highlights-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .highlight-card {
+    max-width: 300px;
+  }
+
+  .swiper-overlay {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .swiper-overlay h1 {
+    font-size: 2rem;
+  }
+
+  .swiper-overlay p {
+    font-size: 1rem;
+  }
+
+  .about-section {
+    padding: 30px;
+    margin: 40px auto;
+  }
+
+  .about-section h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+}
